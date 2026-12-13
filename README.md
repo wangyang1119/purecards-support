@@ -1,0 +1,1 @@
+# purecards-support
