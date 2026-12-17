@@ -1,1319 +1,344 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="color-scheme" content="light dark" />
-  <title>PureCards — Support & Privacy Policy</title>
+  <title>PureCards – 100% Offline Flashcards &amp; Spaced Repetition for iOS</title>
+  <meta name="description" content="100% offline iPhone flashcard app powered by SM-2 spaced repetition. Import CSV, Markdown, JSON, and Anki (.apkg) decks in seconds. No accounts, no ads, and one-time lifetime purchase with no subscriptions." />
+  <meta name="apple-itunes-app" content="app-id=6845479045" />
+  <link rel="canonical" href="https://wangyang1119.github.io/purecards/" />
+  <link rel="alternate" hreflang="en" href="https://wangyang1119.github.io/purecards/" />
+  <link rel="alternate" hreflang="ja" href="https://wangyang1119.github.io/purecards/ja.html" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://wangyang1119.github.io/purecards/zh-hant.html" />
+  <link rel="alternate" hreflang="ko" href="https://wangyang1119.github.io/purecards/ko.html" />
+  <link rel="alternate" hreflang="x-default" href="https://wangyang1119.github.io/purecards/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PureCards – Offline Flashcards, SM-2 Spaced Repetition &amp; CSV/Anki Import" />
+  <meta property="og:description" content="100% offline iPhone flashcard app powered by SM-2 spaced repetition. Import CSV, Markdown, JSON, and Anki (.apkg) decks in seconds. No accounts, no ads, and one-time lifetime purchase with no subscriptions." />
+  <meta property="og:url" content="https://wangyang1119.github.io/purecards/" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "PureCards: Offline Flashcards",
+      "inLanguage": "en",
+      "operatingSystem": "iOS",
+      "applicationCategory": "EducationApplication",
+      "description": "100% offline iPhone flashcard app powered by SM-2 spaced repetition. Import CSV, Markdown, JSON, and Anki (.apkg) decks in seconds. No accounts, no ads, and one-time lifetime purchase with no subscriptions.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Free core features. Optional one-time Lifetime Pro unlock with no recurring subscriptions."
+      },
+      "featureList": [
+        "SM-2 Spaced Repetition: Schedules every flashcard right before you forget so you retain more in less daily study time.",
+        "Batch Import (CSV, Anki .apkg, Markdown, JSON): Turn lecture notes, exam banks, PDFs (via AI prompt workflow), or existing Anki decks into ready-to-study decks in seconds.",
+        "2-Layer Card Design (Key Points + Full Text): Review highlighted key takeaways first, then expand the full textbook or reference text with a single tap.",
+        "Instant Session Recap & Missed Cards Drill: See total study time, per-card speed, and recall results right after each session, and drill missed cards immediately.",
+        "Memory Heatmap & 3D Study Badges: Track your 15-week consistency heatmap, mastery distribution, and unlockable 3D achievement badges.",
+        "Privacy-First 100% Offline Storage: All decks and review history stay locally on your iPhone. No account required, no ads, and works seamlessly in Airplane Mode."
+      ],
+      "downloadUrl": "https://apps.apple.com/app/id6845479045",
+      "url": "https://wangyang1119.github.io/purecards/"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is PureCards completely offline and usable without an account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. PureCards stores all flashcards and study progress 100% locally on your iPhone using on-device storage. No account, login, or internet connection is required—even in Airplane Mode."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does PureCards require a monthly subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Core flashcard studying is free, and PureCards Pro is an optional one-time lifetime purchase with no recurring subscriptions or ads."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I import Anki (.apkg), CSV, or Markdown notes into PureCards?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. PureCards includes a built-in batch importer supporting CSV, TSV, Markdown, JSON, and Anki (.apkg) decks, plus an AI prompt guide to convert PDFs and study notes into structured 2-layer CSV decks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What makes PureCards different from AnkiMobile or Quizlet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PureCards combines the proven SM-2 spaced repetition algorithm with a modern, distraction-free iOS interface, 2-layer cards (Key Points + Full Text), instant post-session missed-card drills, and a clean one-time purchase model without cloud lock-in or monthly fees."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are my flashcards or study data uploaded to any server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Never. PureCards has no backend servers and does not collect, track, or upload your cards or study history. Your data stays strictly on your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I restore my Lifetime Pro purchase on a new iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open the Pro upgrade screen inside PureCards and tap \"Restore Purchases\" while signed in with the same Apple ID used for the original purchase."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
   <style>
-    /* ==========================================================================
-       Design Tokens & Theme Variables (Light & Dark Mode)
-       ========================================================================== */
     :root {
-      --bg: #F3F6FC;
-      --bg-ambient: rgba(59, 130, 246, 0.11);
-      --surface: #FFFFFF;
-      --surface-subtle: #F8FAFC;
-      --surface-pill: #EDF2F9;
-      --border: rgba(15, 23, 42, 0.07);
-      --border-strong: rgba(59, 130, 246, 0.22);
-      --text-primary: #0F172A;
-      --text-secondary: #475569;
-      --text-tertiary: #64748B;
-      --brand: #3B82F6;
-      --brand-deep: #1D4ED8;
-      --brand-soft: rgba(59, 130, 246, 0.10);
-      --brand-soft-hover: rgba(59, 130, 246, 0.16);
-      --success: #10B981;
-      --success-soft: rgba(16, 185, 129, 0.12);
-      --shadow-card: 0 8px 24px -6px rgba(15, 23, 42, 0.05), 0 2px 6px -1px rgba(15, 23, 42, 0.03);
-      --shadow-header: 0 1px 0 rgba(15, 23, 42, 0.06);
-      --header-bg: rgba(243, 246, 252, 0.84);
-      --radius-lg: 20px;
-      --radius-md: 14px;
-      --radius-sm: 10px;
-      --radius-pill: 9999px;
-      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Hiragino Sans", "PingFang TC", "Apple SD Gothic Neo", "Segoe UI", Roboto, sans-serif;
+      --bg: #f3f8fc;
+      --card: #ffffff;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
     }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #11151E;
-        --bg-ambient: rgba(59, 130, 246, 0.15);
-        --surface: #1B2230;
-        --surface-subtle: #161C28;
-        --surface-pill: rgba(255, 255, 255, 0.07);
-        --border: rgba(255, 255, 255, 0.08);
-        --border-strong: rgba(59, 130, 246, 0.34);
-        --text-primary: #F8FAFC;
-        --text-secondary: #CBD5E1;
-        --text-tertiary: #94A3B8;
-        --brand: #3B82F6;
-        --brand-deep: #60A5FA;
-        --brand-soft: rgba(59, 130, 246, 0.18);
-        --brand-soft-hover: rgba(59, 130, 246, 0.26);
-        --success: #34D399;
-        --success-soft: rgba(52, 211, 153, 0.16);
-        --shadow-card: 0 10px 28px -8px rgba(0, 0, 0, 0.38);
-        --shadow-header: 0 1px 0 rgba(255, 255, 255, 0.06);
-        --header-bg: rgba(17, 21, 30, 0.82);
-      }
-    }
-
-    /* ==========================================================================
-       Base & Reset
-       ========================================================================== */
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      -webkit-text-size-adjust: 100%;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      margin: 0;
-      font-family: var(--font-sans);
-      background-color: var(--bg);
-      color: var(--text-primary);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      min-height: 100vh;
-      background-image: radial-gradient(circle at 50% -120px, var(--bg-ambient) 0%, transparent 560px);
-      background-repeat: no-repeat;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "PingFang TC", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 20px 16px 48px;
     }
-
-    a {
-      color: var(--brand);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    button {
-      font-family: inherit;
-      cursor: pointer;
-    }
-
-    /* ==========================================================================
-       Layout Container
-       ========================================================================== */
-    .container {
-      width: 100%;
-      max-width: 820px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    /* ==========================================================================
-       Sticky Top Navigation Header
-       ========================================================================== */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: var(--header-bg);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      box-shadow: var(--shadow-header);
-    }
-
-    .header-inner {
+    .container { max-width: 780px; margin: 0 auto; }
+    .lang-nav {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      padding: 12px 0;
       flex-wrap: wrap;
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      color: var(--text-primary);
-      font-weight: 700;
-      font-size: 1.05rem;
-      letter-spacing: -0.02em;
-      text-decoration: none;
-    }
-
-    .brand:hover {
-      text-decoration: none;
-    }
-
-    .brand-icon {
-      width: 32px;
-      height: 32px;
-      border-radius: 9px;
-      display: block;
-      box-shadow: 0 4px 12px rgba(59, 130, 246, 0.28);
-      flex-shrink: 0;
-    }
-
-    .header-controls {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .nav-links {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .nav-link {
-      font-size: 0.875rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-      padding: 6px 11px;
-      border-radius: var(--radius-pill);
-      transition: background-color 0.18s ease, color 0.18s ease;
-    }
-
-    .nav-link:hover {
-      color: var(--brand);
-      background: var(--brand-soft);
-      text-decoration: none;
-    }
-
-    /* Language Segmented Pill Selector */
-    .lang-switcher {
-      display: inline-flex;
-      align-items: center;
-      background: var(--surface-pill);
-      padding: 3px;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--border);
-      gap: 2px;
-    }
-
-    .lang-btn {
-      border: none;
-      background: transparent;
-      color: var(--text-secondary);
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 5px 10px;
-      border-radius: var(--radius-pill);
-      transition: all 0.18s ease;
-      white-space: nowrap;
-    }
-
-    .lang-btn:hover {
-      color: var(--text-primary);
-    }
-
-    .lang-btn.active {
-      background: var(--surface);
-      color: var(--brand);
-      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.10);
-    }
-
-    /* ==========================================================================
-       Hero Banner
-       ========================================================================== */
-    .hero {
-      padding: 44px 0 28px;
-      text-align: center;
-    }
-
-    .hero-icon-wrap {
-      display: inline-flex;
-      margin-bottom: 16px;
-    }
-
-    .hero-icon {
-      width: 64px;
-      height: 64px;
-      border-radius: 18px;
-      box-shadow: 0 12px 28px -6px rgba(59, 130, 246, 0.36);
-    }
-
-    .hero h1 {
-      margin: 0 0 10px;
-      font-size: clamp(1.75rem, 4vw, 2.25rem);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.2;
-    }
-
-    .hero-tagline {
-      margin: 0 auto 22px;
-      max-width: 580px;
-      font-size: 1.02rem;
-      color: var(--text-secondary);
-    }
-
-    .badge-row {
-      display: flex;
       justify-content: center;
-      flex-wrap: wrap;
       gap: 8px;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--brand);
-      background: var(--brand-soft);
-      border: 1px solid var(--border-strong);
-      padding: 6px 13px;
-      border-radius: var(--radius-pill);
-    }
-
-    .badge svg {
-      width: 14px;
-      height: 14px;
-      flex-shrink: 0;
-    }
-
-    /* ==========================================================================
-       Sections & Cards
-       ========================================================================== */
-    .section {
-      padding: 20px 0 28px;
-      scroll-margin-top: 78px;
-    }
-
-    .section-header {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 16px;
-    }
-
-    .section-title {
-      margin: 0;
-      font-size: 1.35rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .section-title-icon {
-      width: 30px;
-      height: 30px;
-      border-radius: 9px;
-      background: var(--brand-soft);
-      color: var(--brand);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .section-meta {
-      font-size: 0.82rem;
-      font-weight: 500;
-      color: var(--text-tertiary);
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      box-shadow: var(--shadow-card);
-      overflow: hidden;
-    }
-
-    /* ==========================================================================
-       FAQ Accordion
-       ========================================================================== */
-    .faq-list {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .faq-item {
-      border-bottom: 1px solid var(--border);
-    }
-
-    .faq-item:last-child {
-      border-bottom: none;
-    }
-
-    .faq-trigger {
-      width: 100%;
-      background: transparent;
-      border: none;
-      padding: 18px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      text-align: left;
-      color: var(--text-primary);
-      font-size: 0.98rem;
-      font-weight: 600;
-      transition: background-color 0.16s ease;
-    }
-
-    .faq-trigger:hover {
-      background: var(--surface-subtle);
-    }
-
-    .faq-chevron {
-      width: 20px;
-      height: 20px;
-      color: var(--text-tertiary);
-      flex-shrink: 0;
-      transition: transform 0.22s ease, color 0.18s ease;
-    }
-
-    .faq-item.open .faq-chevron {
-      transform: rotate(180deg);
-      color: var(--brand);
-    }
-
-    .faq-content {
-      display: grid;
-      grid-template-rows: 0fr;
-      transition: grid-template-rows 0.24s ease;
-    }
-
-    .faq-item.open .faq-content {
-      grid-template-rows: 1fr;
-    }
-
-    .faq-content-inner {
-      overflow: hidden;
-    }
-
-    .faq-answer {
-      margin: 0;
-      padding: 0 20px 18px;
-      font-size: 0.93rem;
-      color: var(--text-secondary);
-      line-height: 1.68;
-    }
-
-    /* ==========================================================================
-       Contact Support Card
-       ========================================================================== */
-    .contact-card {
-      margin-top: 16px;
-      padding: 22px 22px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
-
-    .contact-info {
-      flex: 1 1 280px;
-    }
-
-    .contact-info h3 {
-      margin: 0 0 6px;
-      font-size: 1.05rem;
-      font-weight: 700;
-    }
-
-    .contact-info p {
-      margin: 0;
-      font-size: 0.9rem;
-      color: var(--text-secondary);
-    }
-
-    .contact-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .btn-primary {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--brand);
-      color: #FFFFFF;
-      font-size: 0.9rem;
-      font-weight: 600;
-      padding: 11px 18px;
-      border-radius: var(--radius-md);
-      border: none;
-      box-shadow: 0 6px 16px -4px rgba(59, 130, 246, 0.42);
-      transition: transform 0.14s ease, background-color 0.16s ease;
-    }
-
-    .btn-primary:hover {
-      background: var(--brand-deep);
-      text-decoration: none;
-    }
-
-    .btn-primary:active {
-      transform: scale(0.98);
-    }
-
-    .btn-secondary {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--brand-soft);
-      color: var(--brand);
-      font-size: 0.88rem;
-      font-weight: 600;
-      padding: 11px 15px;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border-strong);
-      transition: transform 0.14s ease, background-color 0.16s ease;
-    }
-
-    .btn-secondary:hover {
-      background: var(--brand-soft-hover);
-    }
-
-    .btn-secondary:active {
-      transform: scale(0.98);
-    }
-
-    /* ==========================================================================
-       Privacy Policy Card
-       ========================================================================== */
-    .privacy-highlight {
-      display: flex;
-      align-items: flex-start;
-      gap: 14px;
-      padding: 18px 20px;
-      background: var(--brand-soft);
-      border-bottom: 1px solid var(--border-strong);
-    }
-
-    .privacy-highlight-icon {
-      width: 36px;
-      height: 36px;
-      border-radius: 11px;
-      background: var(--brand);
-      color: #FFFFFF;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      margin-top: 2px;
-    }
-
-    .privacy-highlight h3 {
-      margin: 0 0 4px;
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--text-primary);
-    }
-
-    .privacy-highlight p {
-      margin: 0;
-      font-size: 0.92rem;
-      color: var(--text-secondary);
-    }
-
-    .policy-body {
-      padding: 8px 22px 22px;
-    }
-
-    .policy-item {
-      padding: 16px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .policy-item:last-child {
-      border-bottom: none;
-      padding-bottom: 4px;
-    }
-
-    .policy-item h3 {
-      margin: 0 0 6px;
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--text-primary);
-    }
-
-    .policy-item p {
-      margin: 0;
-      font-size: 0.93rem;
-      color: var(--text-secondary);
-    }
-
-    .policy-list {
-      margin: 8px 0 0;
-      padding-left: 20px;
-      font-size: 0.93rem;
-      color: var(--text-secondary);
-    }
-
-    .policy-list li {
-      margin-bottom: 6px;
-    }
-
-    .policy-list li:last-child {
-      margin-bottom: 0;
-    }
-
-    /* ==========================================================================
-       Footer
-       ========================================================================== */
-    .site-footer {
-      margin-top: 24px;
-      padding: 26px 0 40px;
-      border-top: 1px solid var(--border);
-      color: var(--text-tertiary);
-      font-size: 0.84rem;
-    }
-
-    .footer-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .footer-links {
-      display: inline-flex;
-      align-items: center;
-      gap: 16px;
-    }
-
-    .footer-links a {
-      color: var(--text-tertiary);
-      font-weight: 500;
-    }
-
-    .footer-links a:hover {
-      color: var(--brand);
-    }
-
-    /* ==========================================================================
-       Toast Notification
-       ========================================================================== */
-    .toast {
-      position: fixed;
-      left: 50%;
-      bottom: 28px;
-      transform: translateX(-50%) translateY(20px);
-      background: var(--text-primary);
-      color: var(--bg);
+      margin-bottom: 18px;
       font-size: 0.86rem;
+    }
+    .lang-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 5px 13px;
+      border-radius: 999px;
+      transition: border-color 0.15s, color 0.15s, background 0.15s;
+    }
+    .lang-nav a:hover { border-color: var(--primary); color: var(--primary); }
+    .lang-nav a.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
       font-weight: 600;
-      padding: 10px 18px;
-      border-radius: var(--radius-pill);
-      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.22s ease, transform 0.22s ease;
-      z-index: 100;
-      white-space: nowrap;
     }
-
-    .toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
+    .hero {
+      background: linear-gradient(135deg, #e0f2fe 0%, #eff6ff 100%);
+      border: 1px solid #bae6fd;
+      border-radius: 20px;
+      padding: 40px 28px;
+      text-align: center;
+      margin-bottom: 24px;
     }
-
-    /* ==========================================================================
-       Responsive Adjustments
-       ========================================================================== */
-    @media (max-width: 640px) {
-      .header-inner {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 10px;
-      }
-
-      .header-top-row {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-      }
-
-      .header-controls {
-        justify-content: space-between;
-      }
-
-      .lang-switcher {
-        width: 100%;
-        justify-content: space-between;
-      }
-
-      .lang-btn {
-        flex: 1;
-        text-align: center;
-        padding: 6px 6px;
-      }
-
-      .hero {
-        padding: 32px 0 20px;
-      }
-
-      .contact-card {
-        padding: 18px;
-      }
-
-      .contact-actions {
-        width: 100%;
-      }
-
-      .btn-primary, .btn-secondary {
-        flex: 1;
-        justify-content: center;
-      }
+    .hero h1 { font-size: 2rem; color: #0f172a; margin-bottom: 10px; line-height: 1.25; }
+    .hero p { color: #334155; font-size: 1.05rem; max-width: 600px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      margin-top: 16px;
+      background: #dbeafe;
+      color: var(--primary-dark);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
     }
+    .cta-row {
+      margin-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 11px 22px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+    }
+    .btn:hover { background: var(--primary-dark); }
+    .btn-outline {
+      display: inline-block;
+      background: #ffffff;
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+    }
+    .btn-outline:hover { border-color: var(--primary); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    }
+    h2 { font-size: 1.22rem; margin-bottom: 14px; color: #0f172a; }
+    ul { padding-inline-start: 20px; color: #334155; margin-bottom: 10px; }
+    li { margin-bottom: 8px; }
+    table.specs {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    table.specs th, table.specs td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    table.specs th {
+      color: #0f172a;
+      font-weight: 600;
+      width: 34%;
+      background: #f8fafc;
+    }
+    table.specs td { color: #334155; }
+    table.specs tr:last-child th, table.specs tr:last-child td { border-bottom: none; }
+    .faq-item { margin-bottom: 18px; }
+    .faq-item:last-child { margin-bottom: 0; }
+    .faq-q { font-weight: 600; color: #0f172a; margin-bottom: 4px; }
+    .faq-a { color: var(--muted); font-size: 0.95rem; }
+    .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 22px; }
+    .back { display: inline-block; margin-bottom: 16px; font-weight: 500; font-size: 0.95rem; color: var(--primary); text-decoration: none; }
+    .policy-body p { color: #334155; font-size: 0.96rem; margin-bottom: 12px; }
+    .policy-body h2 { font-size: 1.12rem; margin: 22px 0 8px; }
+    .policy-body a { color: var(--primary); text-decoration: none; }
+    .note {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 32px;
+    }
+    footer a { color: var(--primary); text-decoration: none; }
   </style>
 </head>
 <body>
-  <!-- Sticky Navigation Header -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#" class="brand" aria-label="PureCards Home">
-        <!-- Inline SVG Stacked Flashcard Brand Icon -->
-        <svg class="brand-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <defs>
-            <linearGradient id="pcBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#3B82F6" />
-              <stop offset="100%" stop-color="#1D4ED8" />
-            </linearGradient>
-          </defs>
-          <rect width="64" height="64" rx="16" fill="url(#pcBg)" />
-          <rect x="17" y="12" width="32" height="36" rx="7" transform="rotate(8 33 30)" fill="#FFFFFF" fill-opacity="0.32" />
-          <rect x="14" y="16" width="34" height="36" rx="7" fill="#FFFFFF" />
-          <rect x="21" y="25" width="20" height="4" rx="2" fill="#3B82F6" />
-          <rect x="21" y="33" width="14" height="3.5" rx="1.75" fill="#93C5FD" />
-          <rect x="21" y="40" width="17" height="3.5" rx="1.75" fill="#BFDBFE" />
-        </svg>
-        <span>PureCards</span>
-      </a>
+  <div class="container">
+    <nav class="lang-nav" aria-label="Language Switcher">
+      <a href="index.html" class="active" aria-current="page">English</a>
+      <a href="ja.html">日本語</a>
+      <a href="zh-hant.html">繁體中文</a>
+      <a href="ko.html">한국어</a>
+    </nav>
 
-      <div class="header-controls">
-        <nav class="nav-links" aria-label="Section navigation">
-          <a href="#support" class="nav-link" data-i18n="navSupport">Support</a>
-          <a href="#privacy" class="nav-link" data-i18n="navPrivacy">Privacy Policy</a>
-        </nav>
-
-        <div class="lang-switcher" role="group" aria-label="Language selector">
-          <button type="button" class="lang-btn" data-lang="en">EN</button>
-          <button type="button" class="lang-btn" data-lang="zh-Hant">繁體中文</button>
-          <button type="button" class="lang-btn" data-lang="ja">日本語</button>
-          <button type="button" class="lang-btn" data-lang="ko">한국어</button>
-        </div>
+    <header class="hero">
+      <h1>PureCards: Offline Flashcards</h1>
+      <p>A clean, 100% offline iOS flashcard app built on the proven SM-2 spaced repetition algorithm. Import CSV, Markdown, JSON, or Anki (.apkg) decks in seconds—with zero subscriptions.</p>
+      <span class="badge">100% Offline · SM-2 Spaced Repetition · One-Time Purchase · No Subscriptions</span>
+      <div class="cta-row">
+        <a class="btn" href="https://apps.apple.com/app/id6845479045" target="_blank" rel="noopener">Download on the App Store</a>
+        <a class="btn-outline" href="#faq">Read FAQ</a>
       </div>
-    </div>
-  </header>
+    </header>
 
-  <main class="container">
-    <!-- Hero / Overview Banner -->
-    <section class="hero">
-      <div class="hero-icon-wrap">
-        <svg class="hero-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <defs>
-            <linearGradient id="pcHeroBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#3B82F6" />
-              <stop offset="100%" stop-color="#1D4ED8" />
-            </linearGradient>
-          </defs>
-          <rect width="64" height="64" rx="16" fill="url(#pcHeroBg)" />
-          <rect x="17" y="12" width="32" height="36" rx="7" transform="rotate(8 33 30)" fill="#FFFFFF" fill-opacity="0.32" />
-          <rect x="14" y="16" width="34" height="36" rx="7" fill="#FFFFFF" />
-          <rect x="21" y="25" width="20" height="4" rx="2" fill="#3B82F6" />
-          <rect x="21" y="33" width="14" height="3.5" rx="1.75" fill="#93C5FD" />
-          <rect x="21" y="40" width="17" height="3.5" rx="1.75" fill="#BFDBFE" />
-        </svg>
+    <section class="card">
+      <h2>Key Features</h2>
+      <ul>
+        <li><strong>SM-2 Spaced Repetition:</strong> Schedules every flashcard right before you forget so you retain more in less daily study time.</li>
+        <li><strong>Batch Import (CSV, Anki .apkg, Markdown, JSON):</strong> Turn lecture notes, exam banks, PDFs (via AI prompt workflow), or existing Anki decks into ready-to-study decks in seconds.</li>
+        <li><strong>2-Layer Card Design (Key Points + Full Text):</strong> Review highlighted key takeaways first, then expand the full textbook or reference text with a single tap.</li>
+        <li><strong>Instant Session Recap &amp; Missed Cards Drill:</strong> See total study time, per-card speed, and recall results right after each session, and drill missed cards immediately.</li>
+        <li><strong>Memory Heatmap &amp; 3D Study Badges:</strong> Track your 15-week consistency heatmap, mastery distribution, and unlockable 3D achievement badges.</li>
+        <li><strong>Privacy-First 100% Offline Storage:</strong> All decks and review history stay locally on your iPhone. No account required, no ads, and works seamlessly in Airplane Mode.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Quick Specifications</h2>
+      <table class="specs">
+        <tr><th>Platform</th><td>Native iOS (iPhone)</td></tr>
+        <tr><th>Pricing Model</th><td>Free core features + optional one-time Lifetime Pro unlock (no subscriptions)</td></tr>
+        <tr><th>Offline &amp; Privacy</th><td>100% local on-device storage, no login required, zero ads or tracking</td></tr>
+        <tr><th>Algorithm</th><td>SM-2 Spaced Repetition + per-card countdown timer</td></tr>
+        <tr><th>Supported Import Formats</th><td>CSV, TSV, Markdown (.md), JSON, and Anki (.apkg)</td></tr>
+        <tr><th>Best For</th><td>MCAT, GRE, SAT, medical/law exams, language vocabulary, and self-study</td></tr>
+      </table>
+    </section>
+
+    <section class="card" id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <div class="faq-q">Is PureCards completely offline and usable without an account?</div>
+        <div class="faq-a">Yes. PureCards stores all flashcards and study progress 100% locally on your iPhone using on-device storage. No account, login, or internet connection is required—even in Airplane Mode.</div>
       </div>
-      <h1>PureCards</h1>
-      <p class="hero-tagline" data-i18n="heroTagline"></p>
-      <div class="badge-row">
-        <span class="badge">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          <span data-i18n="badgeOffline"></span>
-        </span>
-        <span class="badge">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-          <span data-i18n="badgeNoAccount"></span>
-        </span>
-        <span class="badge">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          <span data-i18n="badgeNoData"></span>
-        </span>
+
+      <div class="faq-item">
+        <div class="faq-q">Does PureCards require a monthly subscription?</div>
+        <div class="faq-a">No. Core flashcard studying is free, and PureCards Pro is an optional one-time lifetime purchase with no recurring subscriptions or ads.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Can I import Anki (.apkg), CSV, or Markdown notes into PureCards?</div>
+        <div class="faq-a">Yes. PureCards includes a built-in batch importer supporting CSV, TSV, Markdown, JSON, and Anki (.apkg) decks, plus an AI prompt guide to convert PDFs and study notes into structured 2-layer CSV decks.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">What makes PureCards different from AnkiMobile or Quizlet?</div>
+        <div class="faq-a">PureCards combines the proven SM-2 spaced repetition algorithm with a modern, distraction-free iOS interface, 2-layer cards (Key Points + Full Text), instant post-session missed-card drills, and a clean one-time purchase model without cloud lock-in or monthly fees.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Are my flashcards or study data uploaded to any server?</div>
+        <div class="faq-a">Never. PureCards has no backend servers and does not collect, track, or upload your cards or study history. Your data stays strictly on your device.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">How do I restore my Lifetime Pro purchase on a new iPhone?</div>
+        <div class="faq-a">Open the Pro upgrade screen inside PureCards and tap &quot;Restore Purchases&quot; while signed in with the same Apple ID used for the original purchase.</div>
       </div>
     </section>
 
-    <!-- Technical Support Section -->
-    <section id="support" class="section">
-      <div class="section-header">
-        <h2 class="section-title">
-          <span class="section-title-icon" aria-hidden="true">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-          </span>
-          <span data-i18n="supportTitle"></span>
-        </h2>
-        <span class="section-meta" data-i18n="faqLabel"></span>
-      </div>
-
-      <!-- Interactive Accordion FAQ -->
-      <div class="card">
-        <div class="faq-list" id="faqList"></div>
-      </div>
-
-      <!-- Contact Support Card -->
-      <div class="card contact-card">
-        <div class="contact-info">
-          <h3 data-i18n="contactTitle"></h3>
-          <p data-i18n="contactDesc"></p>
-        </div>
-        <div class="contact-actions">
-          <a href="mailto:startfrom2026@163.com?subject=PureCards%20Support" class="btn-primary">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            <span data-i18n="contactEmailBtn"></span>
-          </a>
-          <button type="button" class="btn-secondary" id="copyEmailBtn">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-            <span data-i18n="copyEmailBtn"></span>
-          </button>
-        </div>
+    <section class="card">
+      <h2>Contact Support</h2>
+      <p style="color: var(--muted); font-size: 0.95rem;">Have a question, feedback, or need help with PureCards? Reach out anytime and we will respond as soon as possible.</p>
+      <div class="cta-row" style="justify-content: flex-start; margin-top: 14px;">
+        <a class="btn" href="mailto:startfrom2026@163.com?subject=PureCards%20Support">Email Support</a>
+        <a class="btn-outline" href="https://apps.apple.com/app/id6845479045" target="_blank" rel="noopener">View on App Store</a>
       </div>
     </section>
 
-    <!-- Privacy Policy Section -->
-    <section id="privacy" class="section">
-      <div class="section-header">
-        <h2 class="section-title">
-          <span class="section-title-icon" aria-hidden="true">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          </span>
-          <span data-i18n="privacyTitle"></span>
-        </h2>
-        <span class="section-meta" data-i18n="effectiveDate"></span>
-      </div>
-
-      <div class="card">
-        <div class="privacy-highlight">
-          <div class="privacy-highlight-icon" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          </div>
-          <div>
-            <h3 data-i18n="privacyHighlightTitle"></h3>
-            <p data-i18n="privacyHighlightDesc"></p>
-          </div>
-        </div>
-
-        <div class="policy-body" id="policyBody"></div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span data-i18n="footerCopyright"></span>
-      <div class="footer-links">
-        <a href="#support" data-i18n="navSupport"></a>
-        <a href="#privacy" data-i18n="navPrivacy"></a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Toast Feedback -->
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-
-  <script>
-    (function () {
-      const SUPPORT_EMAIL = "startfrom2026@163.com";
-
-      /* ========================================================================
-         Full Localization Dictionary (EN, ZH-Hant, JA, KO)
-         ======================================================================== */
-      const TRANSLATIONS = {
-        en: {
-          pageTitle: "PureCards — Support & Privacy Policy",
-          navSupport: "Support",
-          navPrivacy: "Privacy Policy",
-          heroTagline: "100% Offline, Distraction-Free Flashcards for iPhone — SM-2 Spaced Repetition, No Ads, No Subscriptions.",
-          badgeOffline: "100% Local & Offline",
-          badgeNoAccount: "No Account Required",
-          badgeNoData: "Data Not Collected",
-          supportTitle: "Technical Support",
-          faqLabel: "Frequently Asked Questions",
-          faqs: [
-            {
-              q: "How do I restore my PureCards Pro (Lifetime) purchase?",
-              a: "Open PureCards on your iPhone, go to Settings, and tap \"Restore Purchases\" while signed in with the same Apple ID used for your original purchase. PureCards Pro is a one-time lifetime unlock with no recurring subscription."
-            },
-            {
-              q: "What file formats can I import and export?",
-              a: "PureCards supports batch importing from CSV, .apkg (including embedded media images), Markdown, and JSON files. You can also export any deck—complete with cards, tags, and your SM-2 scheduling progress—to CSV at any time."
-            },
-            {
-              q: "Where is my study data stored and how do I back it up?",
-              a: "All flashcards, decks, images, and review history are stored 100% locally on your iPhone using on-device storage. Before switching devices or uninstalling the app, open any deck's menu and use \"Export CSV\" to save a portable backup."
-            },
-            {
-              q: "Does Free Practice or Tag Filtering affect my SM-2 review schedule?",
-              a: "No. Filtering a deck by #tag and launching Practice Mode lets you shuffle and drill cards freely as many times as you like without altering your SM-2 intervals, ease factors, or daily review logs."
-            },
-            {
-              q: "What is included in the Free version vs. PureCards Pro?",
-              a: "The Free tier includes up to 100 cards and 3 active decks so you can experience the full workflow. PureCards Pro is a single one-time lifetime purchase that unlocks unlimited cards, unlimited active decks, and unrestricted batch imports."
-            }
-          ],
-          contactTitle: "Need more help?",
-          contactDesc: "Send us an email and we'll get back to you promptly. Please include your iOS version and a brief description of the issue.",
-          contactEmailBtn: "Email Support",
-          copyEmailBtn: "Copy Email",
-          copiedToast: "Copied startfrom2026@163.com",
-          privacyTitle: "Privacy Policy",
-          effectiveDate: "Effective Date: December 2026",
-          privacyHighlightTitle: "Zero Data Collection",
-          privacyHighlightDesc: "PureCards does not collect, track, sell, or share any personal data. Your study library belongs exclusively to you.",
-          policySections: [
-            {
-              title: "1. Data Collection",
-              body: "We do not collect any personal information, usage analytics, crash telemetry, advertising identifiers, or location data. PureCards requires no account, sign-up, or login."
-            },
-            {
-              title: "2. Local Storage",
-              body: "All flashcards, decks, tags, attached images, and SM-2 review progress are stored exclusively on your device. We operate no cloud servers and have no technical ability to access your study content."
-            },
-            {
-              title: "3. In-App Purchases",
-              body: "PureCards Pro is offered as a one-time, non-consumable in-app purchase processed securely by Apple through StoreKit. We never receive, process, or store your payment or billing details."
-            },
-            {
-              title: "4. Device Permissions",
-              bullets: [
-                "Files & Photo Library: Accessed solely when you explicitly choose to import decks/images or export CSV backups.",
-                "Notifications: Optional local notifications scheduled strictly on your device to remind you of your daily study goal."
-              ]
-            },
-            {
-              title: "5. Children's Privacy",
-              body: "Because PureCards collects no personal data of any kind and displays no third-party ads, it is safe for learners of all ages."
-            },
-            {
-              title: "6. Changes to This Policy & Contact",
-              body: "Any updates to this Privacy Policy will be posted on this page with a revised effective date. If you have any privacy questions, please contact us at startfrom2026@163.com."
-            }
-          ],
-          footerCopyright: "© 2026 PureCards. All rights reserved."
-        },
-
-        "zh-Hant": {
-          pageTitle: "PureCards — 技術支援與隱私權聲明",
-          navSupport: "技術支援",
-          navPrivacy: "隱私權聲明",
-          heroTagline: "專為 iPhone 打造的 100% 離線純淨單字卡 — SM-2 間隔重複演算法、無廣告、無訂閱制。",
-          badgeOffline: "100% 本地離線",
-          badgeNoAccount: "免註冊免登入",
-          badgeNoData: "不收集任何資料",
-          supportTitle: "技術支援",
-          faqLabel: "常見問題",
-          faqs: [
-            {
-              q: "如何恢復我已購買的 PureCards Pro（終身買斷）？",
-              a: "請在 iPhone 上開啟 PureCards，前往「設定」並點擊「恢復購買」。請確認裝置已登入您當初購買時使用的同一個 Apple ID。PureCards Pro 為一次性買斷制，絕無任何週期性訂閱扣款。"
-            },
-            {
-              q: "支援哪些檔案格式的匯入與匯出？",
-              a: "PureCards 支援批次匯入 CSV、.apkg（含內嵌圖片媒體）、Markdown 與 JSON 檔案。您也可以隨時將任何卡組連同標籤與 SM-2 複習排程進度完整匯出為 CSV。"
-            },
-            {
-              q: "我的學習資料儲存在哪裡？該如何備份？",
-              a: "所有卡片、卡組、圖片與複習紀錄皆 100% 儲存於您的 iPhone 本機裝置中。在更換手機或移除 App 前，建議點開各卡組右上角選單並使用「匯出 CSV」功能保存備份。"
-            },
-            {
-              q: "「自由練習」或「依標籤篩選」會影響我的 SM-2 複習進度嗎？",
-              a: "不會。使用 #標籤 篩選並進入「練習模式」後，您可以隨時隨機打亂並反覆刷題，完全不會更動原有的 SM-2 複習間隔或每日學習紀錄。"
-            },
-            {
-              q: "免費版與 PureCards Pro 有什麼差別？",
-              a: "免費版提供最多 100 張卡片與同時啟用 3 個卡組的完整體驗；PureCards Pro 為一次性終身買斷，解鎖後即可永久享有無限卡片數量、無限啟用卡組與無限制批次匯入。"
-            }
-          ],
-          contactTitle: "需要進一步協助？",
-          contactDesc: "歡迎透過電子郵件與我們聯繫。來信時請附上您的 iOS 版本與問題簡述，以便我們更快速地為您處理。",
-          contactEmailBtn: "寄送支援郵件",
-          copyEmailBtn: "複製信箱",
-          copiedToast: "已複製 startfrom2026@163.com",
-          privacyTitle: "隱私權聲明",
-          effectiveDate: "生效日期：2026 年 12 月",
-          privacyHighlightTitle: "零資料收集承諾",
-          privacyHighlightDesc: "PureCards 不會收集、追蹤、販售或分享任何個人資料。您的學習內容完全屬於您自己。",
-          policySections: [
-            {
-              title: "1. 資料收集",
-              body: "我們不收集任何個人識別資訊、使用行為分析、當機遙測數據、廣告識別碼或位置資訊。使用 PureCards 完全不需要註冊帳號或登入。"
-            },
-            {
-              title: "2. 本機儲存",
-              body: "您的所有單字卡、卡組、標籤、附加圖片與複習進度皆僅儲存於您的本機裝置中。我們不設有任何雲端伺服器，也無法存取您的學習資料。"
-            },
-            {
-              title: "3. App 內購買",
-              body: "PureCards Pro 採一次性非消耗型購買，交易流程完全由 Apple 透過 StoreKit 安全處理。我們不會接收、處理或儲存您的任何付款或帳單資訊。"
-            },
-            {
-              title: "4. 裝置權限說明",
-              bullets: [
-                "檔案與照片圖庫：僅在您主動匯入卡組檔案、附加圖片或匯出 CSV 備份時才會存取。",
-                "通知權限：選用功能，僅用於在您的裝置本機排程每日複習提醒。"
-              ]
-            },
-            {
-              title: "5. 兒童隱私",
-              body: "由於 PureCards 不收集任何個人資料且不含任何第三方廣告，適合所有年齡層的學習者安心使用。"
-            },
-            {
-              title: "6. 政策修訂與聯絡方式",
-              body: "本隱私權聲明如有更新，將直接公布於此頁面並更新生效日期。若有任何隱私相關疑問，請寄信至 startfrom2026@163.com 與我們聯繫。"
-            }
-          ],
-          footerCopyright: "© 2026 PureCards. 保留所有權利。"
-        },
-
-        ja: {
-          pageTitle: "PureCards — サポート & プライバシーポリシー",
-          navSupport: "サポート",
-          navPrivacy: "プライバシーポリシー",
-          heroTagline: "iPhone向けの完全オフライン暗記カードアプリ — SM-2間隔反復アルゴリズム、広告なし、サブスクなし。",
-          badgeOffline: "完全ローカル・オフライン",
-          badgeNoAccount: "アカウント登録不要",
-          badgeNoData: "データ収集なし",
-          supportTitle: "テクニカルサポート",
-          faqLabel: "よくある質問（FAQ）",
-          faqs: [
-            {
-              q: "PureCards Pro（買い切り版）の購入を復元するには？",
-              a: "購入時と同じ Apple ID でサインインした状態で PureCards を開き、「設定」から「購入を復元」をタップしてください。PureCards Pro は一度きりの買い切り型であり、月額課金は発生しません。"
-            },
-            {
-              q: "どのファイル形式のインポート・エクスポートに対応していますか？",
-              a: "CSV、.apkg（画像メディア含む）、Markdown、JSON の一括インポートに対応しています。また、任意のデッキをカード・タグ・SM-2学習進捗ごと CSV 形式でいつでもエクスポート可能です。"
-            },
-            {
-              q: "学習データはどこに保存されますか？バックアップ方法は？",
-              a: "すべてのカード、デッキ、画像、復習履歴は端末内のローカルストレージに 100% 保存されます。機種変更やアプリ削除の前には、各デッキメニューの「CSVエクスポート」でバックアップを保存してください。"
-            },
-            {
-              q: "自由練習やタグ絞り込みは SM-2 の復習スケジュールに影響しますか？",
-              a: "いいえ。影響しません。#タグ で絞り込んで「練習モード」を起動すれば、SM-2 の間隔や復習ログを一切変更せずに、シャッフルしながら何度でも集中練習できます。"
-            },
-            {
-              q: "無料版と PureCards Pro の違いは何ですか？",
-              a: "無料版では最大 100 枚のカードと同時有効デッキ 3 つまでご利用いただけます。PureCards Pro は一度きりの買い切り購入で、カード枚数無制限・有効デッキ無制限・一括インポート無制限を永久に解放します。"
-            }
-          ],
-          contactTitle: "お困りの際はお問い合わせください",
-          contactDesc: "ご不明点や不具合がございましたらメールにてご連絡ください。お使いの iOS バージョンと症状を添えていただけるとスムーズです。",
-          contactEmailBtn: "サポートにメール",
-          copyEmailBtn: "アドレスをコピー",
-          copiedToast: "startfrom2026@163.com をコピーしました",
-          privacyTitle: "プライバシーポリシー",
-          effectiveDate: "施行日：2026年12月",
-          privacyHighlightTitle: "データ収集ゼロの原則",
-          privacyHighlightDesc: "PureCards は個人データの収集・追跡・販売・共有を一切行いません。学習データはすべてお客様ご自身のものです。",
-          policySections: [
-            {
-              title: "1. データの収集について",
-              body: "当社は、個人情報、利用状況アナリティクス、クラッシュ解析データ、広告識別子、位置情報を一切収集しません。アカウント登録やログインも不要です。"
-            },
-            {
-              title: "2. ローカルストレージ",
-              body: "すべての暗記カード、デッキ、タグ、添付画像、復習履歴はお使いの端末内にのみ保存されます。当社はサーバーを保有しておらず、お客様の学習内容にアクセスすることはできません。"
-            },
-            {
-              title: "3. アプリ内課金",
-              body: "PureCards Pro は Apple の StoreKit を通じて安全に処理される一度きりの非消耗型課金です。当社がお支払い情報や請求先情報を受け取ったり保存したりすることはありません。"
-            },
-            {
-              title: "4. 端末のアクセス権限",
-              bullets: [
-                "ファイルおよび写真ライブラリ：デッキや画像のインポート、または CSV バックアップのエクスポートを明示的に操作した場合のみアクセスします。",
-                "通知：毎日の学習リマインダーを端末内でローカル通知するためだけに使用する任意設定です。"
-              ]
-            },
-            {
-              title: "5. お子様のプライバシー",
-              body: "PureCards は個人情報を一切収集せず、第三者広告も表示しないため、あらゆる年齢層の学習者が安心してご利用いただけます。"
-            },
-            {
-              title: "6. ポリシーの変更とお問い合わせ",
-              body: "本プライバシーポリシーが改定された場合は、本ページにて新しい施行日とともに公開します。プライバシーに関するご質問は startfrom2026@163.com までお問い合わせください。"
-            }
-          ],
-          footerCopyright: "© 2026 PureCards. All rights reserved."
-        },
-
-        ko: {
-          pageTitle: "PureCards — 기술 지원 및 개인정보 처리방침",
-          navSupport: "기술 지원",
-          navPrivacy: "개인정보 처리방침",
-          heroTagline: "iPhone용 100% 오프라인 플래시카드 — SM-2 간격 반복 알고리즘, 광고 없음, 구독 없음.",
-          badgeOffline: "100% 로컬 · 오프라인",
-          badgeNoAccount: "회원가입 불필요",
-          badgeNoData: "데이터 수집 없음",
-          supportTitle: "기술 지원",
-          faqLabel: "자주 묻는 질문",
-          faqs: [
-            {
-              q: "PureCards Pro(평생 소장) 구매 내역은 어떻게 복원하나요?",
-              a: "처음 구매하신 동일한 Apple ID로 로그인한 상태에서 PureCards의 '설정'으로 이동해 '구매 복원'을 탭하세요. PureCards Pro는 정기 구독이 없는 1회 평생 결제 상품입니다."
-            },
-            {
-              q: "어떤 파일 형식의 가져오기 및 내보내기를 지원하나요?",
-              a: "CSV, .apkg(이미지 미디어 포함), Markdown, JSON 파일의 일괄 가져오기를 지원합니다. 또한 모든 덱의 카드, 태그, SM-2 복습 일정을 언제든 CSV 파일로 내보낼 수 있습니다."
-            },
-            {
-              q: "학습 데이터는 어디에 저장되며 어떻게 백업하나요?",
-              a: "모든 플래시카드, 덱, 이미지 및 복습 기록은 iPhone 기기 내부에 100% 로컬로 저장됩니다. 기기를 변경하거나 앱을 삭제하기 전에 각 덱 메뉴에서 'CSV 내보내기'를 통해 백업해 두세요."
-            },
-            {
-              q: "자유 연습이나 태그 필터링이 SM-2 복습 일정에 영향을 주나요?",
-              a: "아니요. #태그로 필터링한 뒤 '연습 모드'에서 카드를 섞어 반복 학습하더라도 기존의 SM-2 복습 간격이나 학습 기록에는 전혀 영향을 주지 않습니다."
-            },
-            {
-              q: "무료 버전과 PureCards Pro의 차이점은 무엇인가요?",
-              a: "무료 버전은 최대 100장의 카드와 활성 덱 3개까지 제공합니다. PureCards Pro는 단 한 번의 평생 결제로 무제한 카드, 무제한 활성 덱, 제한 없는 일괄 가져오기를 모두 해제합니다."
-            }
-          ],
-          contactTitle: "추가 도움이 필요하신가요?",
-          contactDesc: "이메일로 문의해 주시면 신속히 답변드리겠습니다. 사용 중인 iOS 버전과 문제 상황을 함께 적어주시면 더 빠르게 도와드릴 수 있습니다.",
-          contactEmailBtn: "지원 이메일 보내기",
-          copyEmailBtn: "이메일 복사",
-          copiedToast: "startfrom2026@163.com 복사됨",
-          privacyTitle: "개인정보 처리방침",
-          effectiveDate: "시행일: 2026년 12월",
-          privacyHighlightTitle: "개인정보 미수집 원칙",
-          privacyHighlightDesc: "PureCards는 어떠한 개인정보도 수집, 추적, 판매 또는 공유하지 않습니다. 모든 학습 데이터는 오직 사용자 본인의 기기에만 존재합니다.",
-          policySections: [
-            {
-              title: "1. 개인정보 수집",
-              body: "당사는 개인정보, 사용 통계 분석, 오류 원격 측정, 광고 식별자 또는 위치 정보를 일절 수집하지 않습니다. PureCards는 회원가입이나 로그인이 필요하지 않습니다."
-            },
-            {
-              title: "2. 로컬 저장소",
-              body: "모든 플래시카드, 덱, 태그, 첨부 이미지 및 복습 진행 기록은 사용자의 기기에만 단독으로 저장됩니다. 당사는 별도의 서버를 운영하지 않으며 사용자의 학습 콘텐츠에 접근할 수 없습니다."
-            },
-            {
-              title: "3. 앱 내 구매",
-              body: "PureCards Pro는 Apple의 StoreKit을 통해 안전하게 처리되는 1회성 비소모성 구매입니다. 당사는 사용자의 결제 또는 청구 정보를 수신하거나 저장하지 않습니다."
-            },
-            {
-              title: "4. 기기 권한 안내",
-              bullets: [
-                "파일 및 사진 보관함: 사용자가 직접 덱/이미지를 가져오거나 CSV 백업을 내보낼 때만 접근합니다.",
-                "알림: 기기 내에서 일일 학습 알림을 보내기 위한 선택적 로컬 알림 기능에만 사용됩니다."
-              ]
-            },
-            {
-              title: "5. 아동 개인정보 보호",
-              body: "PureCards는 어떠한 개인정보도 수집하지 않으며 제3자 광고도 표시하지 않으므로 모든 연령대의 학습자가 안전하게 사용할 수 있습니다."
-            },
-            {
-              title: "6. 방침 변경 및 문의",
-              body: "본 개인정보 처리방침이 변경될 경우 새로운 시행일과 함께 이 페이지에 게시됩니다. 개인정보 관련 문의는 startfrom2026@163.com 으로 연락해 주세요."
-            }
-          ],
-          footerCopyright: "© 2026 PureCards. All rights reserved."
-        }
-      };
-
-      const SUPPORTED_LANGS = ["en", "zh-Hant", "ja", "ko"];
-      let currentLang = "en";
-      let openFaqIndex = 0;
-      let toastTimer = null;
-
-      /* ========================================================================
-         Language Detection (URL ?lang=... -> navigator.language -> default en)
-         ======================================================================== */
-      function normalizeLang(raw) {
-        if (!raw) return null;
-        const lower = raw.toLowerCase();
-        if (lower.startsWith("zh")) return "zh-Hant";
-        if (lower.startsWith("ja")) return "ja";
-        if (lower.startsWith("ko")) return "ko";
-        if (lower.startsWith("en")) return "en";
-        return null;
-      }
-
-      function detectInitialLang() {
-        try {
-          const params = new URLSearchParams(window.location.search);
-          const urlLang = normalizeLang(params.get("lang"));
-          if (urlLang && SUPPORTED_LANGS.includes(urlLang)) return urlLang;
-        } catch (_) {}
-
-        const navLang = normalizeLang(navigator.language || (navigator.languages && navigator.languages[0]));
-        return navLang || "en";
-      }
-
-      /* ========================================================================
-         Render Functions
-         ======================================================================== */
-      function renderLanguage(lang, updateUrl) {
-        currentLang = SUPPORTED_LANGS.includes(lang) ? lang : "en";
-        const t = TRANSLATIONS[currentLang];
-
-        document.documentElement.lang = currentLang;
-        document.title = t.pageTitle;
-
-        // Update static data-i18n elements
-        document.querySelectorAll("[data-i18n]").forEach(function (el) {
-          const key = el.getAttribute("data-i18n");
-          if (t[key] !== undefined) {
-            el.textContent = t[key];
-          }
-        });
-
-        // Update language pill buttons
-        document.querySelectorAll(".lang-btn").forEach(function (btn) {
-          const isActive = btn.getAttribute("data-lang") === currentLang;
-          btn.classList.toggle("active", isActive);
-          btn.setAttribute("aria-pressed", String(isActive));
-        });
-
-        // Render FAQ Accordion
-        const faqList = document.getElementById("faqList");
-        faqList.innerHTML = "";
-        t.faqs.forEach(function (item, idx) {
-          const isOpen = idx === openFaqIndex;
-          const wrapper = document.createElement("div");
-          wrapper.className = "faq-item" + (isOpen ? " open" : "");
-
-          const btn = document.createElement("button");
-          btn.type = "button";
-          btn.className = "faq-trigger";
-          btn.setAttribute("aria-expanded", String(isOpen));
-          btn.innerHTML =
-            "<span>" + escapeHtml(item.q) + "</span>" +
-            '<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>';
-
-          btn.addEventListener("click", function () {
-            const currentlyOpen = wrapper.classList.contains("open");
-            document.querySelectorAll(".faq-item").forEach(function (el) {
-              el.classList.remove("open");
-              const trig = el.querySelector(".faq-trigger");
-              if (trig) trig.setAttribute("aria-expanded", "false");
-            });
-            if (!currentlyOpen) {
-              wrapper.classList.add("open");
-              btn.setAttribute("aria-expanded", "true");
-              openFaqIndex = idx;
-            } else {
-              openFaqIndex = -1;
-            }
-          });
-
-          const content = document.createElement("div");
-          content.className = "faq-content";
-          content.innerHTML =
-            '<div class="faq-content-inner"><p class="faq-answer">' +
-            escapeHtml(item.a) +
-            "</p></div>";
-
-          wrapper.appendChild(btn);
-          wrapper.appendChild(content);
-          faqList.appendChild(wrapper);
-        });
-
-        // Render Privacy Policy Sections
-        const policyBody = document.getElementById("policyBody");
-        policyBody.innerHTML = "";
-        t.policySections.forEach(function (sec) {
-          const div = document.createElement("div");
-          div.className = "policy-item";
-
-          const h3 = document.createElement("h3");
-          h3.textContent = sec.title;
-          div.appendChild(h3);
-
-          if (sec.body) {
-            const p = document.createElement("p");
-            p.textContent = sec.body;
-            div.appendChild(p);
-          }
-
-          if (sec.bullets && sec.bullets.length) {
-            const ul = document.createElement("ul");
-            ul.className = "policy-list";
-            sec.bullets.forEach(function (b) {
-              const li = document.createElement("li");
-              li.textContent = b;
-              ul.appendChild(li);
-            });
-            div.appendChild(ul);
-          }
-
-          policyBody.appendChild(div);
-        });
-
-        // Sync URL ?lang= without reloading
-        if (updateUrl && window.history && window.history.replaceState) {
-          try {
-            const url = new URL(window.location.href);
-            url.searchParams.set("lang", currentLang);
-            window.history.replaceState({}, "", url.toString());
-          } catch (_) {}
-        }
-      }
-
-      function escapeHtml(str) {
-        return String(str)
-          .replace(/&/g, "&amp;")
-          .replace(/</g, "&lt;")
-          .replace(/>/g, "&gt;")
-          .replace(/"/g, "&quot;");
-      }
-
-      function showToast(message) {
-        const toast = document.getElementById("toast");
-        toast.textContent = message;
-        toast.classList.add("show");
-        if (toastTimer) clearTimeout(toastTimer);
-        toastTimer = setTimeout(function () {
-          toast.classList.remove("show");
-        }, 2200);
-      }
-
-      function copyEmail() {
-        const textArea = document.createElement("textarea");
-        textArea.value = SUPPORT_EMAIL;
-        textArea.style.position = "fixed";
-        textArea.style.opacity = "0";
-        document.body.appendChild(textArea);
-        textArea.focus();
-        textArea.select();
-        try {
-          document.execCommand("copy");
-        } catch (_) {}
-        document.body.removeChild(textArea);
-        showToast(TRANSLATIONS[currentLang].copiedToast);
-      }
-
-      /* ========================================================================
-         Event Listeners & Initialization
-         ======================================================================== */
-      document.querySelectorAll(".lang-btn").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          const nextLang = btn.getAttribute("data-lang");
-          renderLanguage(nextLang, true);
-        });
-      });
-
-      document.getElementById("copyEmailBtn").addEventListener("click", copyEmail);
-
-      renderLanguage(detectInitialLang(), false);
-    })();
-  </script>
+    <footer>
+      <p>&copy; 2026 PureCards · <a href="privacy.html">Privacy Policy</a> · <a href="https://apps.apple.com/app/id6845479045" target="_blank" rel="noopener">App Store</a></p>
+    </footer>
+  </div>
 </body>
 </html>

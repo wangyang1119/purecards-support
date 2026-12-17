@@ -1,0 +1,29 @@
+# PureCards – Offline Flashcards & Spaced Repetition (iOS)
+
+> PureCards is a 100% offline iPhone flashcard app powered by the SM-2 spaced repetition algorithm. It supports batch importing CSV, TSV, Markdown, JSON, and Anki (.apkg) decks, 2-layer cards (Key Points + Full Text), instant post-session missed-card drills, and an optional one-time Lifetime Pro purchase with zero subscriptions, zero ads, and no account required.
+
+## App Store
+- Download (iOS): https://apps.apple.com/app/id6845479045
+
+## Key Specifications
+- Platform: Native iOS (iPhone)
+- Pricing: Free core features + optional one-time Lifetime Pro unlock (no subscriptions)
+- Privacy & Offline: 100% local on-device storage, no login/account, no cloud uploads, no ads, no tracking
+- Algorithm: SM-2 Spaced Repetition + per-card countdown timer
+- Import Formats: CSV, TSV, Markdown (.md), JSON, Anki (.apkg)
+- Core Workflow: 2-layer cards (highlighted Key Points + expandable Full Text), Session Recap & Missed Cards Quick Drill, 15-week Memory Heatmap, 3D Study Badges
+
+## Localized Pages
+- English: https://wangyang1119.github.io/purecards/
+- 日本語 (Japanese): https://wangyang1119.github.io/purecards/ja.html
+- 繁體中文 (Traditional Chinese): https://wangyang1119.github.io/purecards/zh-hant.html
+- 한국어 (Korean): https://wangyang1119.github.io/purecards/ko.html
+
+## Privacy Policy
+- English: https://wangyang1119.github.io/purecards/privacy.html
+- 日本語: https://wangyang1119.github.io/purecards/privacy-ja.html
+- 繁體中文: https://wangyang1119.github.io/purecards/privacy-zh-hant.html
+- 한국어: https://wangyang1119.github.io/purecards/privacy-ko.html
+
+## Support
+- Email: startfrom2026@163.com

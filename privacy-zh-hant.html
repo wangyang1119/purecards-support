@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隱私權政策 – PureCards</title>
+  <link rel="canonical" href="https://wangyang1119.github.io/purecards/privacy-zh-hant.html" />
+  <link rel="alternate" hreflang="en" href="https://wangyang1119.github.io/purecards/privacy.html" />
+  <link rel="alternate" hreflang="ja" href="https://wangyang1119.github.io/purecards/privacy-ja.html" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://wangyang1119.github.io/purecards/privacy-zh-hant.html" />
+  <link rel="alternate" hreflang="ko" href="https://wangyang1119.github.io/purecards/privacy-ko.html" />
+  <link rel="alternate" hreflang="x-default" href="https://wangyang1119.github.io/purecards/privacy.html" />
+  <style>
+    :root {
+      --bg: #f3f8fc;
+      --card: #ffffff;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "PingFang TC", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 20px 16px 48px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 18px;
+      font-size: 0.86rem;
+    }
+    .lang-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 5px 13px;
+      border-radius: 999px;
+      transition: border-color 0.15s, color 0.15s, background 0.15s;
+    }
+    .lang-nav a:hover { border-color: var(--primary); color: var(--primary); }
+    .lang-nav a.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+      font-weight: 600;
+    }
+    .hero {
+      background: linear-gradient(135deg, #e0f2fe 0%, #eff6ff 100%);
+      border: 1px solid #bae6fd;
+      border-radius: 20px;
+      padding: 40px 28px;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .hero h1 { font-size: 2rem; color: #0f172a; margin-bottom: 10px; line-height: 1.25; }
+    .hero p { color: #334155; font-size: 1.05rem; max-width: 600px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      margin-top: 16px;
+      background: #dbeafe;
+      color: var(--primary-dark);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+    .cta-row {
+      margin-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 11px 22px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+    }
+    .btn:hover { background: var(--primary-dark); }
+    .btn-outline {
+      display: inline-block;
+      background: #ffffff;
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+    }
+    .btn-outline:hover { border-color: var(--primary); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    }
+    h2 { font-size: 1.22rem; margin-bottom: 14px; color: #0f172a; }
+    ul { padding-inline-start: 20px; color: #334155; margin-bottom: 10px; }
+    li { margin-bottom: 8px; }
+    table.specs {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    table.specs th, table.specs td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    table.specs th {
+      color: #0f172a;
+      font-weight: 600;
+      width: 34%;
+      background: #f8fafc;
+    }
+    table.specs td { color: #334155; }
+    table.specs tr:last-child th, table.specs tr:last-child td { border-bottom: none; }
+    .faq-item { margin-bottom: 18px; }
+    .faq-item:last-child { margin-bottom: 0; }
+    .faq-q { font-weight: 600; color: #0f172a; margin-bottom: 4px; }
+    .faq-a { color: var(--muted); font-size: 0.95rem; }
+    .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 22px; }
+    .back { display: inline-block; margin-bottom: 16px; font-weight: 500; font-size: 0.95rem; color: var(--primary); text-decoration: none; }
+    .policy-body p { color: #334155; font-size: 0.96rem; margin-bottom: 12px; }
+    .policy-body h2 { font-size: 1.12rem; margin: 22px 0 8px; }
+    .policy-body a { color: var(--primary); text-decoration: none; }
+    .note {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 32px;
+    }
+    footer a { color: var(--primary); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="lang-nav" aria-label="Language Switcher">
+      <a href="privacy.html">English</a>
+      <a href="privacy-ja.html">日本語</a>
+      <a href="privacy-zh-hant.html" class="active" aria-current="page">繁體中文</a>
+      <a href="privacy-ko.html">한국어</a>
+    </nav>
+
+    <a class="back" href="zh-hant.html">← 返回 PureCards 技術支援</a>
+
+    <main class="card policy-body">
+      <h1 style="font-size: 1.75rem; color: #0f172a; margin-bottom: 6px;">隱私權政策</h1>
+      <div class="updated">最後更新日期：2026 年 12 月</div>
+
+      <h2>1. 100% 本機離線儲存</h2>
+      <p>PureCards 是一款 100% 離線運作的隱私優先閃卡工具。您建立或匯入的所有卡組、字卡、標籤與學習統計皆僅儲存於您的裝置本機中，不會上傳至任何雲端伺服器。</p>
+
+      <h2>2. 免登入且不收集個人資料</h2>
+      <p>使用 PureCards 無須註冊帳號或登入。我們不收集、不儲存、亦不向任何第三方分享您的個人資料、使用行為分析或廣告追蹤識別碼。</p>
+
+      <h2>3. 檔案匯入與匯出</h2>
+      <p>當您匯入 CSV、Markdown、JSON 或 Anki（.apkg）檔案時，所有解析均在您的 iPhone 本機完成，檔案內容絕不會傳送至外部伺服器。</p>
+
+      <h2>4. App 內購買</h2>
+      <p>一次買斷 Pro 升級透過 Apple App Store（StoreKit）安全結帳，開發者不會取得或儲存您的付款資訊或 Apple ID。</p>
+
+      <h2>5. 聯絡我們</h2>
+      <p>如對本隱私權政策有任何疑問，請來信至 <a href="mailto:startfrom2026@163.com">startfrom2026@163.com</a>。</p>
+
+      <div class="note">本隱私權政策適用於 PureCards iOS 應用程式。</div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 PureCards · <a href="zh-hant.html">Support</a> · <a href="https://apps.apple.com/app/id6845479045" target="_blank" rel="noopener">App Store</a></p>
+    </footer>
+  </div>
+</body>
+</html>
