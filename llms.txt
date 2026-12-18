@@ -14,16 +14,16 @@
 - Core Workflow: 2-layer cards (highlighted Key Points + expandable Full Text), Session Recap & Missed Cards Quick Drill, 15-week Memory Heatmap, 3D Study Badges
 
 ## Localized Pages
-- English: https://wangyang1119.github.io/purecards/
-- 日本語 (Japanese): https://wangyang1119.github.io/purecards/ja.html
-- 繁體中文 (Traditional Chinese): https://wangyang1119.github.io/purecards/zh-hant.html
-- 한국어 (Korean): https://wangyang1119.github.io/purecards/ko.html
+- English: https://wangyang1119.github.io/purecards-support/
+- 日本語 (Japanese): https://wangyang1119.github.io/purecards-support/ja.html
+- 繁體中文 (Traditional Chinese): https://wangyang1119.github.io/purecards-support/zh-hant.html
+- 한국어 (Korean): https://wangyang1119.github.io/purecards-support/ko.html
 
 ## Privacy Policy
-- English: https://wangyang1119.github.io/purecards/privacy.html
-- 日本語: https://wangyang1119.github.io/purecards/privacy-ja.html
-- 繁體中文: https://wangyang1119.github.io/purecards/privacy-zh-hant.html
-- 한국어: https://wangyang1119.github.io/purecards/privacy-ko.html
+- English: https://wangyang1119.github.io/purecards-support/privacy.html
+- 日本語: https://wangyang1119.github.io/purecards-support/privacy-ja.html
+- 繁體中文: https://wangyang1119.github.io/purecards-support/privacy-zh-hant.html
+- 한국어: https://wangyang1119.github.io/purecards-support/privacy-ko.html
 
 ## Support
 - Email: startfrom2026@163.com

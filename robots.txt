@@ -10,4 +10,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://wangyang1119.github.io/purecards/sitemap.xml
+Sitemap: https://wangyang1119.github.io/purecards-support/sitemap.xml

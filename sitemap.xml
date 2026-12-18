@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://wangyang1119.github.io/purecards/</loc>
+    <loc>https://wangyang1119.github.io/purecards-support/</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://wangyang1119.github.io/purecards/privacy.html</loc>
+    <loc>https://wangyang1119.github.io/purecards-support/privacy.html</loc>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://wangyang1119.github.io/purecards/ja.html</loc>
+    <loc>https://wangyang1119.github.io/purecards-support/ja.html</loc>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://wangyang1119.github.io/purecards/privacy-ja.html</loc>
+    <loc>https://wangyang1119.github.io/purecards-support/privacy-ja.html</loc>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://wangyang1119.github.io/purecards/zh-hant.html</loc>
+    <loc>https://wangyang1119.github.io/purecards-support/zh-hant.html</loc>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://wangyang1119.github.io/purecards/privacy-zh-hant.html</loc>
+    <loc>https://wangyang1119.github.io/purecards-support/privacy-zh-hant.html</loc>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://wangyang1119.github.io/purecards/ko.html</loc>
+    <loc>https://wangyang1119.github.io/purecards-support/ko.html</loc>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://wangyang1119.github.io/purecards/privacy-ko.html</loc>
+    <loc>https://wangyang1119.github.io/purecards-support/privacy-ko.html</loc>
     <priority>0.4</priority>
   </url>
 </urlset>
